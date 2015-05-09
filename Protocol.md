@@ -4,6 +4,14 @@ The server is designed with flexibility in mind. The server is meant to be able 
 
 Additionally, the server has itself no restriction on how many games a client can play with at once (primarily in order to support computer-controlled opponents, so called "bots" or "AIs").
 
+## General
+
+All messages from you to the server needs to be terminated by the line feed character, `\n`.
+
+All messages from the server to you will also be terminated by the line feed character, `\n`.
+
+Don't forget to flush your sockets!
+
 ### Login
 
 Send `USER xxx username password`
