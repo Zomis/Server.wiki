@@ -4,11 +4,11 @@ After the server has sent a `NEWG` message to the clients, it will immediately s
 
 From server:
 
-    CONF id ship-name width height ship-name width height ship-name width height...
+    CONF id mapWidth mapHeight ship-name width height ship-name width height ship-name width height...
 
 For example:
 
-    CONF 0 Air_Carrier 5 1 Battleship 4 1 Submarine 3 1 Submarine 3 1 Patrol 2 1
+    CONF 0 10 10 Air_Carrier 5 1 Battleship 4 1 Submarine 3 1 Submarine 3 1 Patrol 2 1
 
 This is the information about the different types of ships in the game. In this example, there is the following ships:
 
